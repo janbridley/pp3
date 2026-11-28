@@ -2,9 +2,9 @@
 
 A small battery readout for the menu bar.
 
-| On battery | Charging | Fully charged on external power |
-| :---: | :---: | :---: |
-| <img src="docs/pp3-battery.svg" alt="82%" width="120"> | <img src="docs/pp3-charging.svg" alt="82%" width="120"> | <img src="docs/pp3-full.svg" alt="100%" width="120"> |
+|                       On battery                       |                        Charging                         |           Fully charged on external power            |
+| :----------------------------------------------------: | :-----------------------------------------------------: | :--------------------------------------------------: |
+| <img src="docs/pp3-battery.svg" alt="82%" width="30%"> | <img src="docs/pp3-charging.svg" alt="82%" width="30%"> | <img src="docs/pp3-full.svg" alt="100%" width="30%"> |
 
 ## Install
 
