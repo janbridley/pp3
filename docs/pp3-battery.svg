@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="32" viewBox="0 0 60 32" role="img" aria-labelledby="title">
+  <title id="title">82% on battery</title>
+  <style>
+    .icon { color: #15171a; }
+    @media (prefers-color-scheme: dark) {
+      .icon { color: #f0f3f6; }
+    }
+  </style>
+  <g class="icon" color="#15171a">
+  <g fill="none" stroke="currentColor" stroke-width="1.8">
+    <rect x="4" y="3" width="46" height="26" rx="2.5"/>
+    <path d="M44 3 V29"/>
+    <path d="M50 7 H52.3 A1.2 1.2 0 0 1 53.5 8.2 V12.3 A1.2 1.2 0 0 1 52.3 13.5 H50"/>
+    <path d="M50 18.5 H53.3 A1.2 1.2 0 0 1 54.5 19.7 V23.8 A1.2 1.2 0 0 1 53.3 25 H50"/>
+  </g>
+  <path fill="currentColor" d="M44 29 H47.5 A2.5 2.5 0 0 0 50 26.5 V7.68 H44 Z"/>
+  <text x="24" y="22.3" text-anchor="middle" font-size="18" fill="currentColor"
+        font-family="SF Pro Display, Helvetica, Arial, sans-serif" font-weight="700">82</text>
+  </g>
+</svg>

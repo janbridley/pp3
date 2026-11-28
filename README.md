@@ -2,9 +2,9 @@
 
 A small battery readout for the menu bar.
 
-<p align="center">
-  <img src="docs/pp3-states.svg" alt="pp3 battery icon: 82%, 82% charging, and 100% charging" width="100%">
-</p>
+| On battery | Charging | Fully charged on external power |
+| :---: | :---: | :---: |
+| <img src="docs/pp3-battery.svg" alt="82%" width="120"> | <img src="docs/pp3-charging.svg" alt="82%" width="120"> | <img src="docs/pp3-full.svg" alt="100%" width="120"> |
 
 ## Install
 
